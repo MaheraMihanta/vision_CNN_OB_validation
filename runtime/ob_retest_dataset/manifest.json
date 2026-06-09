@@ -1,0 +1,64 @@
+{
+  "source_file": "E:\\PROJET\\AMD_HACKATHON\\AI_agent_hackathon\\ai_agent_hackathon_project\\Donn\u00e9es_historiques_XAUUSD_fusion_markets\\data_2020_2024_M15.xlsx",
+  "output_dir": "E:\\PROJET\\AMD_HACKATHON\\AI_agent_hackathon\\ai_agent_hackathon_project\\vision_ob_retest\\runtime\\ob_retest_dataset",
+  "symbol": "XAUUSD",
+  "timeframe": "M15",
+  "source_timezone": "UTC",
+  "timeframe_minutes": 15,
+  "total_candles_loaded": 89985,
+  "samples": 5549,
+  "labels": [
+    "bullish_wick_retest",
+    "bearish_wick_retest",
+    "body_retest_or_deep_touch",
+    "invalidated",
+    "no_retest"
+  ],
+  "counts": {
+    "bullish_wick_retest": 1876,
+    "bearish_wick_retest": 1794,
+    "body_retest_or_deep_touch": 1075,
+    "invalidated": 518,
+    "no_retest": 286
+  },
+  "split_counts": {
+    "train": {
+      "bullish_wick_retest": 1311,
+      "bearish_wick_retest": 1246,
+      "body_retest_or_deep_touch": 764,
+      "invalidated": 368,
+      "no_retest": 195
+    },
+    "val": {
+      "bullish_wick_retest": 287,
+      "bearish_wick_retest": 276,
+      "body_retest_or_deep_touch": 152,
+      "invalidated": 78,
+      "no_retest": 39
+    },
+    "test": {
+      "bullish_wick_retest": 278,
+      "bearish_wick_retest": 272,
+      "body_retest_or_deep_touch": 159,
+      "invalidated": 72,
+      "no_retest": 52
+    }
+  },
+  "window_candles": 96,
+  "image_size": 224,
+  "draw_annotations": true,
+  "train_ratio": 0.7,
+  "val_ratio": 0.15,
+  "test_ratio": 0.15000000000000005,
+  "rules": {
+    "min_body_outside_zone_share": 0.6,
+    "max_body_zone_overlap_share": 0.4,
+    "max_wick_penetration_zone_share": 1.0,
+    "min_gap_zone_ratio": 0.0,
+    "max_scan_candles": 384,
+    "include_no_retest": true,
+    "no_retest_min_wait_candles": 24,
+    "price_tolerance": 1e-09
+  },
+  "anti_leak_policy": "Every rendered window ends at observation_index; no future candles are drawn."
+}
